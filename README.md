@@ -4,6 +4,7 @@ Frontend del marketplace de artesanía de comunidades de Oaxaca. Proyecto final 
 
 - API: https://oaken-darkgray-panther-10.hostingersite.com/api
 - Swagger: https://oaken-darkgray-panther-10.hostingersite.com/api/docs
+- Documentación https://drive.google.com/drive/folders/1sn0d-7vd2TS_Xc6jXIFCvc9Z5PIyr9YW?usp=sharing |
 
 ## Stack
 
@@ -26,7 +27,7 @@ Otros comandos: `npm run build` (revisa tipos y compila), `npm run lint`, `npm r
 ```
 src/
 ├── modules/              Un módulo por equipo; cada quien trabaja solo en el suyo
-│   ├── auth/             /login, /registro
+│   ├── auth/        Inicio de sesión, registro y perfil
 │   ├── catalogo/         /, /productos/:slug, /talleres/:id
 │   ├── compra/           /carrito, /checkout, /pedidos, /pedidos/:id
 │   ├── artesano/         /mi-taller y sus secciones
